@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Minion Talk — Translate to Minion Language</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Minion Talk 😜</h1>
+      <p>Type English, get Minion-speak. Powered by FunTranslations (with a local fallback).</p>
+    </header>
+
+    <section class="translator">
+      <textarea id="inputText" placeholder="Type something in English..." rows="6"></textarea>
+
+      <div class="controls">
+        <button id="translateBtn">Translate →</button>
+        <label class="switch">
+          <input type="checkbox" id="useApi" checked />
+          <span class="slider"></span>
+        </label>
+        <small>Use FunTranslations API</small>
+      </div>
+
+      <div id="resultBox" class="result">
+        <h2>Minion Translation</h2>
+        <div id="outputText" class="output">Your translation will appear here...</div>
+      </div>
+
+      <div id="status" class="status"></div>
+
+      <footer class="credits">
+        <small>Note: Free API may have rate limits. If the API fails, local fallback will be used.</small>
+      </footer>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
